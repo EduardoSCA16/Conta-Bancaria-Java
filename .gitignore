@@ -1,0 +1,14 @@
+### IntelliJ IDEA ###
+.idea/
+*.iml
+out/
+
+### Build ###
+target/
+
+### Java ###
+*.class
+
+### OS ###
+.DS_Store
+Thumbs.db
